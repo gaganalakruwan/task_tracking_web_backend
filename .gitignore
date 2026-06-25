@@ -1,0 +1,41 @@
+# dependencies
+node_modules/
+
+# env
+.env
+.env.local
+.env.*.local
+
+# build output
+dist/
+.next/
+out/
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# test coverage
+coverage/
+
+# cache
+.cache/
+.turbo/
+
+# Prisma
+prisma/migrations/*.db
+
+# Tooling / local only
+.superpowers/
+*.docx
+
+# Mobile app — submitted as a separate repository
+task/
